@@ -1,0 +1,7 @@
+# Reproduced with Python 3.13.1 on Windows.
+# CUDA run used torch 2.8.0+cu129. If pip cannot resolve the CUDA build from the default index, install PyTorch from https://pytorch.org/get-started/locally/ and then install the remaining packages from this file.
+numpy==2.2.4
+pandas==2.2.3
+pyarrow==23.0.1
+PyYAML==6.0.2
+torch==2.8.0

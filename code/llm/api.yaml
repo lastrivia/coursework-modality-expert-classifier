@@ -1,0 +1,51 @@
+api_list:
+
+- name: "deepseek-v4-pro"
+  provider: "deepseek"
+  type: "openai-compatible"
+  base_url: "https://api.deepseek.com"
+  key: "DEEPSEEK_API_KEY"
+  thinking: "enabled"
+  reasoning_effort : "high"
+  max_parallel: 40
+
+- name: "deepseek-v4-flash"
+  provider: "deepseek"
+  type: "openai-compatible"
+  base_url: "https://api.deepseek.com"
+  key: "DEEPSEEK_API_KEY"
+  thinking: "enabled"
+  reasoning_effort : "high"
+  max_parallel: 40
+
+# - name: "mimo-v2.5-pro"
+#   provider: "xiaomi"
+#   type: "openai-compatible"
+#   base_url: "https://api.xiaomimimo.com/v1"
+#   key: "MIMO_API_KEY"
+#   thinking: "enabled"
+#   max_parallel: 40
+
+- name: "mimo-v2.5"
+  provider: "xiaomi"
+  type: "openai-compatible"
+  base_url: "https://api.xiaomimimo.com/v1"
+  key: "MIMO_API_KEY"
+  thinking: "enabled"
+  max_parallel: 40
+
+# - name: "glm-5.1"
+#   provider: "sjtu-aic"
+#   type: "openai-compatible"
+#   base_url: "https://models.sjtu.edu.cn/api/v1/"
+#   key: "SJTU_AIC_API_KEY"
+#   thinking: "enabled"
+#   max_parallel: 5
+
+# - name: "minimax-m2.7"
+#   provider: "sjtu-aic"
+#   type: "openai-compatible"
+#   base_url: "https://models.sjtu.edu.cn/api/v1/"
+#   key: "SJTU_AIC_API_KEY"
+#   thinking: "enabled"
+#   max_parallel: 5
